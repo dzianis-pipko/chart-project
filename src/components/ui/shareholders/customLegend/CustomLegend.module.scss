@@ -1,0 +1,41 @@
+.wrapper {
+	display: flex;
+	flex-direction: column;
+	gap: rem(12);
+	width: rem(205);
+	min-width: rem(205);
+	margin-right: rem(8);
+	margin-left: rem(8);
+
+	@include respond-down(xl) {
+		width: rem(405);
+	}
+
+	@include respond-down(lg) {
+		width: rem(250);
+	}
+
+	@include respond-down(md) {
+		width: 100%;
+		margin-right: 0;
+		margin-left: 0;
+		padding: 0 rem(18);
+	}
+
+	&Item {
+		display: flex;
+		gap: rem(8);
+		border-bottom: rem(1) solid $color-bg-separator;
+		padding-bottom: rem(8);
+	}
+	&Icon {
+		width: rem(10.667);
+		height: rem(10.667);
+		flex-shrink: 0;
+		border-radius: 50%;
+		margin: rem(10.67);
+	}
+	&Text {
+		//
+	}
+}

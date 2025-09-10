@@ -1,0 +1,15 @@
+.chartWrapper {
+	width: 100%;
+	min-width: rem(301);
+	max-width: rem(301);
+	aspect-ratio: 1 / 1;
+
+	@include respond-down(md) {
+		max-width: rem(240);
+		min-width: rem(100);
+	}
+}
+
+.chartCell {
+	transition: all 0.3s ease;
+}

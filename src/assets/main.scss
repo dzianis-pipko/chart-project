@@ -1,0 +1,17 @@
+@use '@/assets/styles/base/reset';
+@use '@/assets/styles/base/fonts';
+@use '@/assets/styles/base/globals';
+@use '@/assets/styles/base/typography';
+
+/* Утилиты (глобально через alias и additionalData) */
+@use '@/assets/styles/utils/index' as *;
+@use '@/assets/styles/components/container';
+
+/*
+@use "@/assets/styles/utils/index" as utils;
+
+.button {
+  @include utils.flex-center;
+  background-color: utils.$color-primary;
+}
+*/

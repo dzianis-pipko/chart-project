@@ -1,0 +1,48 @@
+@use 'sass:map';
+@use './variables' as *;
+
+@mixin font($name, $filename, $weight: normal, $style: normal) {
+	@font-face {
+		font-family: '#{$name}';
+		src:
+			local('#{$name}'),
+			url('../fonts/#{$filename}.woff2') format('woff2'),
+			url('../fonts/#{$filename}.woff') format('woff');
+		font-weight: $weight;
+		font-style: $style;
+		font-display: swap;
+		// unicode-range: U+000-5FF; // Латинские символы
+	}
+}
+
+@mixin flex-center {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+@mixin respond-up($bp) {
+	$value: map.get($breakpoints, $bp);
+	@if $value {
+		@media (min-width: $value) {
+			@content;
+		}
+	}
+}
+
+@mixin respond-down($bp) {
+	$value: map.get($breakpoints, $bp);
+	@if $value {
+		@media (max-width: $value) {
+			@content;
+		}
+	}
+}
+
+@mixin font-style-set($size, $weight: 400, $line: normal, $style: normal, $letter: normal) {
+	font-size: $size;
+	font-weight: $weight;
+	line-height: $line;
+	font-style: $style;
+	letter-spacing: $letter;
+}

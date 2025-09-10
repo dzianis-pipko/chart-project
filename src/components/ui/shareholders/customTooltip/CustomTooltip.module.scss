@@ -1,0 +1,31 @@
+.tooltip {
+	position: relative;
+	padding: rem(8) rem(16);
+	border-radius: rem(8);
+	background: $color-white;
+	box-shadow: 0 0 1px 0 rgba(23, 35, 57, 0.6);
+
+	&Inner {
+		display: flex;
+		flex-direction: column;
+		align-items: flex-start;
+		gap: rem(4);
+	}
+	&Title {
+		font-weight: 500;
+		color: $color-text;
+	}
+	&Value {
+		color: $color-text;
+	}
+	&Arrow {
+		position: absolute;
+		width: rem(8);
+		height: rem(8);
+		background-color: $color-white;
+		left: 50%;
+		bottom: rem(-4);
+		transform: translateX(-50%) rotate(45deg);
+		border-radius: 0 0 rem(2) 0;
+	}
+}

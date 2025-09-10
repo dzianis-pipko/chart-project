@@ -1,0 +1,32 @@
+@use '@/assets/styles/utils/index' as *;
+
+:root {
+	font-family: $font-primary;
+	color: $color-white;
+	background-color: $color-bg-page;
+
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+html {
+	font-size: 16px;
+}
+
+body {
+	margin: 0;
+	min-width: 100%;
+	min-height: 100vh;
+	width: 100%;
+	font-family: $font-primary;
+	background-color: $color-bg-page;
+	color: $color-text;
+}
+
+#root {
+	width: 100%;
+	min-height: 100vh;
+	height: 100%;
+}
